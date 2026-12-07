@@ -53,26 +53,3 @@ A third-person single-player survival game set on a WW2 beach battlefield. Survi
 
 ---
 
-### 🎮 Zombie Survival
-
-An earlier single-player survival game built with Unreal Engine 4. Survive as many zombie waves as possible in a woodland environment while managing limited ammunition, food, and water.
-
-The project was intentionally developed using a **50/50 C++ and Blueprint approach**, with core gameplay systems implemented in C++ and gameplay/UI interactions implemented using Blueprints.
-
-**My work**
-
-* Developed and integrated the core gameplay systems.
-* Implemented player movement and shooting systems in C++.
-* Developed the zombie wave spawning system in C++.
-* Implemented zombie AI with patrol, chase, attack, and reset states.
-* Developed resource pickup and inventory interactions using Blueprints.
-* Created an interactive inventory UI for using collected resources.
-* Implemented food, water, and ammunition systems.
-* Integrated C++ gameplay systems with Blueprint-based interactions and UI.
-* Integrated third-party models, animations, and other visual assets.
-
-**Built with:** Unreal Engine 4 · C++ · Blueprints
-
-**Assets:** Character models, animations, and other visual assets were sourced from publicly available third-party assets. Programming, gameplay systems, C++ implementation, Blueprint systems, integration, and UI implementation were done by me.
-
-[Source Code](REPOSITORY_URL) · [Play](BUILD_URL) · [Gameplay Video](VIDEO_URL)
