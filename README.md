@@ -1,110 +1,69 @@
-# Balkan Hustler
+# Hi, I'm Emil
 
-A Unity 6 isometric action game featuring police AI, a wanted system, NPC interactions, missions, and an autonomous traffic simulation with configurable road networks, traffic lights, and pedestrian-aware vehicle behavior.
+**Junior Software Developer | Game Development | Unity & C#**
 
-## My Contributions
+I am a Master's graduate in Informatics with one year of professional experience as a Unity Programmer, primarily developing games and interactive applications for clients.
 
-I was the sole programmer responsible for the game's gameplay systems and technical implementation.
+My main interests are game development, gameplay programming, and software engineering. I enjoy building systems, solving technical problems, and exploring new technologies.
 
-### Police AI and Wanted System
+Currently looking for new opportunities in game development and software engineering.
 
-- Developed a centralized wanted system with crime reporting, configurable wanted duration, and automatic wanted-state clearing.
-- Implemented police AI using a five-state behavior system: **Patrol, Move to Crime, Chase, Shooting, and Search**.
-- Developed police detection using configurable hearing radius, visual detection radius, field of view, and line-of-sight checks.
-- Implemented police investigation of reported crime locations.
-- Developed pursuit and combat behaviors, including ranged shooting and searching for the player's last known position.
-- Implemented a police reinforcement system triggered by police kills, with a randomized chance of spawning additional officers near reported crime locations.
+## Technical Skills
 
-### Autonomous Traffic Simulation
+**Programming Languages**
+- C#
+- C++
+- Java
+- Kotlin
+- PHP
+- JavaScript
 
-One of the main technical features of the project is its configurable, node-based traffic simulation.
+**Game Development**
+- Unity
+- Unreal Engine 4
+- Gameplay Programming
+- AI and NPC Behavior
+- Game Systems and Mechanics
 
-- Developed a road network system configurable directly in the Unity Editor.
-- Implemented road connections with configurable speed limits, turn directions, curved paths, and optional traffic-light references.
-- Developed curved vehicle navigation using control points and Catmull–Rom spline interpolation.
-- Implemented autonomous vehicle movement, including route selection, acceleration, deceleration, and rotation.
-- Developed a vehicle spawning system using configurable spawn nodes and distance checks.
-- Implemented traffic-light coordination with alternating signal groups, configurable green and yellow durations, and all-red intervals.
-- Developed intersection detection and vehicle priority handling, including left-turning vehicles yielding to vehicles going straight.
-- Implemented obstacle detection using forward raycasts.
-- Developed pedestrian-aware crosswalk behavior, making vehicles stop while pedestrians are crossing, even when the traffic light is green.
-- Added vehicle presentation details, including functional brake lights and speed-dependent idle vibration.
-- Implemented stuck-vehicle detection and automatic despawning.
+**Tools & Technologies**
+- Git and GitHub
+- Visual Studio
+- Android Studio
+- Docker
+- MySQL
+- JIRA and Confluence
+- Maven
+- RESTful Services
 
-### Pedestrian AI
+## Featured Projects
 
-- Developed a node-based pedestrian navigation system using Unity NavMesh Agents.
-- Implemented configurable pedestrian routes with randomized next-node selection.
-- Added waiting behavior at designated nodes and crosswalks.
-- Implemented normal and panic behaviors, allowing pedestrians to flee when attacked.
-- Integrated pedestrian crime reporting with the wanted system.
-- Connected pedestrian movement states with character animations.
+### Balkan Hustler
+A top-down isometric action game inspired by classic GTA titles, developed with Unity 6 and C#. Features include police AI, wanted systems, autonomous traffic simulation, pedestrian behavior, and mission systems.
 
-### Gameplay Systems
+[View Repository](https://github.com/emil2998/BalkanHustler)
 
-- Implemented NPC health, damage, death, and pickup-drop systems.
-- Developed shooting mechanics and weapon interactions.
-- Implemented mission and objective systems based on designs provided by my collaborator.
-- Implemented NPC dialogue interactions using dialogue content written by my collaborator.
-- Created and customized most of the game's UI using Unity's UI systems.
+### SurviveOrDie
+A third-person survival game developed with Unity 6 and C#. Features include zombie AI, wave-based enemy spawning, weapon systems, resource management, and temporary barricades.
 
-## Collaboration
+[View Repository](https://github.com/emil2998/SurviveOrDie) · [Download Game](https://github.com/emil2998/SurviveOrDie/releases/tag/v0.1.0-alpha-Windows)
 
-My collaborator contributed to the project by:
-- Designing the city map layout using purchased assets.
-- Writing NPC dialogue.
-- Designing missions and their objectives.
+## Game Development Portfolio
 
-I was responsible for programming and implementing the gameplay systems, AI, traffic simulation, and most UI customization.
+I have also developed several smaller games and participated in Global Game Jam events.
 
-## Technologies
+Find more of my games and playable projects on itch.io:
 
-- **Engine:** Unity 6
-- **Language:** C#
-- **Tools:** Visual Studio, Git
+**[emihalic.itch.io](https://emihalic.itch.io/)**
 
-## Platforms
+## Education
 
-- **Android:** Completed build; primary target platform.
-- **PC:** Unfinished development build.
+- **Master's Degree in Informatics – Information and Software Engineering**  
+  University of Zagreb, Faculty of Organization and Informatics, Varaždin.
+- **Unity Game Developer Program – 6 months**  
+  PISMO – Novska.
 
-## Assets and Credits
+## Currently Exploring
 
-Character models, vehicle models, animations, and other visual assets were sourced from purchased or publicly available third-party assets. These assets were integrated into the project and were not created by me.
-
-## Project Status
-
-**Prototype — core gameplay systems implemented.**
-
-The project demonstrates the implementation of several interconnected gameplay systems, but it is not a finished or fully polished game.
-
-## Media and Links
-
-- [Gameplay Video](VIDEO_URL)
-- [Source Code](REPOSITORY_URL)
-- [Play the Game](ITCHIO_URL)
-
-### 🎮 SurviveOrDie
-
-A third-person single-player survival game set on a WW2 beach battlefield. Survive waves of zombies while managing limited ammunition, food, and water, and use collected wood to build temporary barricades.
-
-**My work**
-
-* Developed and integrated the core gameplay systems.
-* Implemented zombie AI with patrol, chase, attack, and reset states.
-* Implemented wave-based zombie spawning.
-* Developed weapon systems with single-fire, burst-fire, and automatic fire modes.
-* Implemented bullet spread and accuracy based on aiming and player movement.
-* Implemented resource spawning and pickup systems for ammunition, food, water, and wood.
-* Developed a wood inventory and destructible barricade system.
-* Created and customized the game's UI using Unity's UI systems.
-* Integrated character controllers, animations, gameplay systems, and third-party assets.
-
-**Built with:** Unity · C#
-
-**Assets:** Character models, animations, and other visual assets were sourced from publicly available third-party assets. Programming, gameplay systems, integration, and most UI customization were done by me.
-
-[Source Code](REPOSITORY_URL) · [Play](ITCHIO_URL) · [Gameplay Video](VIDEO_URL)
-
----
-
+- Unity Command-Line Interface (CLI) and build automation.
+- AI-assisted development and agentic programming workflows.
+- New tools and technologies for improving software development workflows.
