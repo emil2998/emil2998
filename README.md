@@ -1,29 +1,3 @@
-## Featured Projects
-
-### 🎮 SurviveOrDie
-
-A third-person single-player survival game set on a WW2 beach battlefield. Survive waves of zombies while managing limited ammunition, food, and water, and use collected wood to build temporary barricades.
-
-**My work**
-
-* Developed and integrated the core gameplay systems.
-* Implemented zombie AI with patrol, chase, attack, and reset states.
-* Implemented wave-based zombie spawning.
-* Developed weapon systems with single-fire, burst-fire, and automatic fire modes.
-* Implemented bullet spread and accuracy based on aiming and player movement.
-* Implemented resource spawning and pickup systems for ammunition, food, water, and wood.
-* Developed a wood inventory and destructible barricade system.
-* Created and customized the game's UI using Unity's UI systems.
-* Integrated character controllers, animations, gameplay systems, and third-party assets.
-
-**Built with:** Unity · C#
-
-**Assets:** Character models, animations, and other visual assets were sourced from publicly available third-party assets. Programming, gameplay systems, integration, and most UI customization were done by me.
-
-[Source Code](REPOSITORY_URL) · [Play](ITCHIO_URL) · [Gameplay Video](VIDEO_URL)
-
----
-
 ### 🎮 Balkan Hustler
 
 A top-down isometric action game inspired by classic GTA titles. Explore the city, complete missions, interact with NPCs, fight enemies, and escape the police when your wanted status rises.
@@ -53,23 +27,27 @@ A top-down isometric action game inspired by classic GTA titles. Explore the cit
 
 ---
 
-### 🎮 Asteroid Avoider
+## Featured Projects
 
-A 3D arcade survival game presented from a 2D perspective. Control a spaceship, destroy incoming asteroids, and survive for as long as possible.
+### 🎮 SurviveOrDie
+
+A third-person single-player survival game set on a WW2 beach battlefield. Survive waves of zombies while managing limited ammunition, food, and water, and use collected wood to build temporary barricades.
 
 **My work**
 
 * Developed and integrated the core gameplay systems.
-* Implemented player movement and controls.
-* Developed asteroid spawning and behavior.
-* Implemented shooting and asteroid destruction.
-* Developed the survival and scoring systems.
+* Implemented zombie AI with patrol, chase, attack, and reset states.
+* Implemented wave-based zombie spawning.
+* Developed weapon systems with single-fire, burst-fire, and automatic fire modes.
+* Implemented bullet spread and accuracy based on aiming and player movement.
+* Implemented resource spawning and pickup systems for ammunition, food, water, and wood.
+* Developed a wood inventory and destructible barricade system.
 * Created and customized the game's UI using Unity's UI systems.
-* Integrated third-party visual assets.
+* Integrated character controllers, animations, gameplay systems, and third-party assets.
 
 **Built with:** Unity · C#
 
-**Assets:** Visual assets were sourced from publicly available third-party assets. Programming, gameplay systems, integration, and most UI customization were done by me.
+**Assets:** Character models, animations, and other visual assets were sourced from publicly available third-party assets. Programming, gameplay systems, integration, and most UI customization were done by me.
 
 [Source Code](REPOSITORY_URL) · [Play](ITCHIO_URL) · [Gameplay Video](VIDEO_URL)
 
