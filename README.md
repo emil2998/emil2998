@@ -19,7 +19,7 @@ A top-down isometric action game inspired by classic GTA titles. Explore the cit
 
 **Built with:** Unity · C#
 
-**Platforms:** PC · Mobile
+**Platforms:** Android
 
 **Assets:** Character models, vehicle models, animations, and other visual assets were sourced from publicly available third-party assets. Programming, gameplay systems, AI, traffic simulation, integration, and most UI customization were done by me.
 
