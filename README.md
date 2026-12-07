@@ -45,7 +45,7 @@ A top-down isometric action game inspired by classic GTA titles, developed with 
 ### SurviveOrDie
 A third-person survival game developed with Unity 6 and C#. Features include zombie AI, wave-based enemy spawning, weapon systems, resource management, and temporary barricades.
 
-[View Repository](https://github.com/emil2998/SurviveOrDie) · [Download Game](https://github.com/emil2998/SurviveOrDie/releases/tag/v0.1.0-alpha-Windows)
+[View Repository](https://github.com/emil2998/SurviveOrDie)
 
 ## Game Development Portfolio
 
