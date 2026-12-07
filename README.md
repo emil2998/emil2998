@@ -1,8 +1,6 @@
 # Balkan Hustler
 
-Balkan Hustler is a top-down isometric action game inspired by classic GTA titles. Set in an urban environment, the game allows players to explore the city, interact with NPCs, complete missions, and attract police attention by committing crimes.
-
-The project focuses on gameplay programming and city simulation, featuring police AI, a wanted system, NPC interactions, and an autonomous traffic system.
+A Unity 6 isometric action game featuring police AI, a wanted system, NPC interactions, missions, and an autonomous traffic simulation with configurable road networks, traffic lights, and pedestrian-aware vehicle behavior.
 
 ## My Contributions
 
