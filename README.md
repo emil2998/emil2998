@@ -51,6 +51,8 @@ A third-person survival game developed with Unity 6 and C#. Features include zom
 
 I have also developed several smaller games and participated in Global Game Jam events.
 
+**[Global Game Jam profile](https://globalgamejam.org/users/emil2998)**
+
 Find more of my games and playable projects on itch.io:
 
 **[emihalic.itch.io](https://emihalic.itch.io/)**
